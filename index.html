@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Meet recently described animals of the Amazon rainforest. Explore their characteristics and uncover three research photographs for each species.">
+  <title>Amazon, Uncovered — A field journal</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#discoveries">Skip to discoveries</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#home" aria-label="Amazon Uncovered home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26 5C12 3 4 10 7 20c3 9 18 7 19-15Z"/><path d="m5 28 16-17M12 21l-1-7m7 1 6 1"/></svg> AMAZON, UNCOVERED</a>
+    <nav aria-label="Main navigation"><a href="#discoveries">Discoveries</a><a href="#about">The journal</a></nav>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="eyebrow">A FIELD JOURNAL · AMAZONIA</div>
+      <h1>Still a world<br>to <em>uncover.</em></h1>
+      <div class="hero-bottom"><p>Small wonders. Remarkable details.<br>Meet a few of the Amazon’s newest names in science.</p><a class="text-link" href="#discoveries">Explore the discoveries</a></div>
+      <div class="edition"><span>RECENT DESCRIPTIONS / 2025–2026</span><span>3 SPECIES · 9 IMAGE REVEALS</span></div>
+    </section>
+    <section class="collection wrap" id="discoveries" aria-labelledby="collection-title">
+      <div class="collection-heading"><h2 id="collection-title">Hidden in plain sight.</h2><p>Choose a cover to reveal a photograph.</p></div>
+      <div class="filters" role="group" aria-label="Filter animals"><button type="button" class="filter active" aria-pressed="true" data-filter="all">All discoveries <span>3</span></button><button type="button" class="filter" aria-pressed="false" data-filter="fish">Fish <span>1</span></button><button type="button" class="filter" aria-pressed="false" data-filter="amphibian">Amphibians <span>2</span></button></div>
+      <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+      <div id="animals"></div>
+      <noscript><p>Please enable JavaScript to explore the animal profiles and reveal their photos.</p></noscript>
+    </section>
+    <section class="about wrap" id="about" aria-labelledby="about-title"><div><span class="eyebrow">BEYOND THE PHOTOGRAPH</span><h2 id="about-title">A name is only<br>the beginning.</h2></div><div class="about-copy"><p>New to science doesn’t mean new to the forest. A species can live alongside people for generations before researchers formally describe it.</p><p>This is a curated collection of recent 2025–2026 descriptions, rather than a complete ranking of the latest discoveries. Dates refer to scientific publication, not the first sighting. Characteristics and photographs come from the studies linked in each profile.</p><p class="small">Researched 4 December 2026. This journal is updated manually.</p></div></section>
+    <section class="credits wrap"><details><summary>Research sources & photo credits</summary><div id="credits"></div><p>Images are reproduced under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0</a>. Individual panels were cropped from research plates; the killifish detail is a crop of its male portrait. No AI-generated animal imagery is used.</p></details></section>
+  </main>
+  <footer class="wrap"><a class="footer-brand" href="#home">Amazon, Uncovered.</a><span>Stay curious. Look a little closer.</span><a href="#discoveries">Back to discoveries</a></footer>
+</body>
+</html>
